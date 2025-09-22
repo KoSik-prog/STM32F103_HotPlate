@@ -62,11 +62,10 @@ void Error_Handler(void);
 #define AC_ZERO_Pin GPIO_PIN_13
 #define AC_ZERO_GPIO_Port GPIOC
 #define AC_ZERO_EXTI_IRQn EXTI15_10_IRQn
-#define ENC_1_Pin GPIO_PIN_0
-#define ENC_1_GPIO_Port GPIOA
-#define ENC_1_EXTI_IRQn EXTI0_IRQn
-#define ENC_2_Pin GPIO_PIN_1
-#define ENC_2_GPIO_Port GPIOA
+#define ENC1_Pin GPIO_PIN_0
+#define ENC1_GPIO_Port GPIOA
+#define ENC2_Pin GPIO_PIN_1
+#define ENC2_GPIO_Port GPIOA
 #define BUTTON_1_Pin GPIO_PIN_2
 #define BUTTON_1_GPIO_Port GPIOA
 #define BUTTON_1_EXTI_IRQn EXTI2_IRQn
@@ -90,6 +89,7 @@ void Error_Handler(void);
 #define AC_PWM1_GPIO_Port GPIOB
 #define AC_PWM2_Pin GPIO_PIN_7
 #define AC_PWM2_GPIO_Port GPIOB
+
 /* USER CODE BEGIN Private defines */
 
 /* USER CODE END Private defines */
